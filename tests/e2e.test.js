@@ -43,7 +43,7 @@ const signup = async (p, email) => { await p.getByText('Crear una cuenta').click
 const addExercise = async (p, name) => { await p.getByRole('button', { name: 'Añadir ejercicio' }).click(); await p.getByRole('button', { name, exact: true }).click(); };
 
 test('app completa', { concurrency: true }, async (t) => {
-  const browser = await chromium.launch(), demo = await serve(), live = await serve(CONFIG);
+  const browser = await chromium.launch(), demo = await serve("export const SUPABASE_URL='';export const SUPABASE_KEY='';"), live = await serve(CONFIG);
   t.after(async () => { await browser.close(); demo.close(); live.close(); });
 
   const demoRun = t.test('modo prueba: rutina, series, libras, calendario y progreso', async () => {
