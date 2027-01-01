@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://*.supabase.co; base-uri 'none'; form-action 'self'">
+<title>Mi Gym</title>
+<meta name="description" content="Registra tu asistencia, tus ejercicios y tu progreso en el gym.">
+<meta name="theme-color" content="#f3f5ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121612" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Mi Gym">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="css/styles.css">
+<script src="vendor/supabase.js" defer></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<p id="status" role="status"></p>
+<main id="main"></main>
+<nav id="nav" aria-label="Secciones" hidden>
+<a href="#/hoy">Hoy</a>
+<a href="#/rutinas">Rutinas</a>
+<a href="#/calendario">Calendario</a>
+<a href="#/progreso">Progreso</a>
+<a href="#/ajustes">Ajustes</a>
+</nav>
+<div id="toast" role="alert"></div>
+<noscript>Activa JavaScript para usar la app.</noscript>
+</body>
+</html>
